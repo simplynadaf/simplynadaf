@@ -1,22 +1,22 @@
 [
   {
+    "title": "Amazon Ergo Review: Fast, Open and Cheap for Coding Agents",
+    "url": "https://dev.to/aws-builders/amazon-ergo-review-fast-open-and-cheap-for-coding-agents-462p",
+    "file": "assets/writing/post-1.svg"
+  },
+  {
     "title": "My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.",
     "url": "https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd",
-    "file": "assets/writing/post-1.svg"
+    "file": "assets/writing/post-2.svg"
   },
   {
     "title": "Stop AI Agents Acting on Bluffs? A Strands Decider 2B Tool Gate Test",
     "url": "https://dev.to/aws-builders/stop-ai-agents-acting-on-bluffs-a-strands-decider-2b-tool-gate-test-5004",
-    "file": "assets/writing/post-2.svg"
+    "file": "assets/writing/post-3.svg"
   },
   {
     "title": "AI agents open 17 million pull requests a month. I built a gate that rejects the ones that lie.",
     "url": "https://dev.to/aws-builders/ai-agents-open-17-million-pull-requests-a-month-i-built-a-gate-that-rejects-the-ones-that-lie-46n7",
-    "file": "assets/writing/post-3.svg"
-  },
-  {
-    "title": "Stop Trusting npm Scans: Run Untrusted Packages in an Isolated AWS Sandbox",
-    "url": "https://dev.to/aws-builders/stop-trusting-npm-scans-run-untrusted-packages-in-an-isolated-aws-sandbox-cmm",
     "file": "assets/writing/post-4.svg"
   }
 ]
