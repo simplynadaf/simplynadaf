@@ -81,5 +81,5 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mo
 <text x="678" y="422" font-weight="700" fill="#00d9ff" style="font-size:23px">34,727</text>
 <text x="678" y="442" fill="#6e7681" style="font-size:10.5px">on DEV</text>
 <text x="40" y="474" class="dim" style="font-size:11px"><tspan class="gr">$</tspan> auto-updated daily via GitHub Actions</text>
-<text x="840" y="474" text-anchor="end" fill="#6e7681" style="font-size:11px">// last sync 2026-12-10</text>
+<text x="840" y="474" text-anchor="end" fill="#6e7681" style="font-size:11px">// last sync 2026-12-11</text>
 </svg>
